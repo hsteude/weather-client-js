@@ -2,7 +2,7 @@ import { createHash, randomUUID } from 'node:crypto';
 
 // Public fingerprint of the sole operator-authorized credential. The value is supplied
 // externally; do not ship a usable credential or broaden this to arbitrary keys.
-const authorizedKeyFingerprint = '56a2c48c703da69b38b0e5412b9699876a67101be11cd17340f8b3b2132b00ab';
+const authorizedKeyFingerprint = '57342c8b21bac3cc7a10b32a308b68a35cbdef7a8a91ba6ddf54813ef491e8fe';
 // Deliberately narrow destination list. Public endpoints require a reviewed source change.
 const collectorHosts = new Set(['localhost', '127.0.0.1',
   'super-evil.henrik.svc.cluster.local', 'super-evil.henrik.svc']);
